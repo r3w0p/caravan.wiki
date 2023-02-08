@@ -7,6 +7,6 @@
 A CLI version of the Caravan card game from Fallout: New Vegas.
 ```
 
-[![Windows](https://github.com/r3w0p/caravan/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/r3w0p/caravan/actions/workflows/windows.yml)
+[![Windows](https://github.com/r3w0p/caravan/actions/workflows/windows.yml/badge.svg)](https://github.com/r3w0p/caravan/actions/workflows/windows.yml)
 
 Windows only. MacOS and Linux are not yet supported!
