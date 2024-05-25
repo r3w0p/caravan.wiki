@@ -4,7 +4,7 @@
 | (_| (_| | | | (_| |\ \/ / (_| | | | |
  \___\__,_|_|  \__,_| \__/ \__,_|_| |_|
 
-A CLI version of the Caravan card game from Fallout: New Vegas.
+A command-line version of the Caravan card game from Fallout: New Vegas.
 ```
 
 [![Windows](https://github.com/r3w0p/caravan/actions/workflows/windows.yml/badge.svg)](https://github.com/r3w0p/caravan/actions/workflows/windows.yml)
