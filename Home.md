@@ -3,7 +3,7 @@
 
 A command-line version of the Caravan card game from Fallout: New Vegas.
 
-This game follows the rules of the [original card game](https://fallout.fandom.com/wiki/Caravan_(game)) with a few constraints put in place to enable it to be well implemented for the command line. Details on gameplay and controls can be found in the [README](https://github.com/r3w0p/caravan/blob/main/README) as well as in this wiki. Features that are planned for future project development can be found on the [Projects](https://github.com/r3w0p/caravan/projects) page.
+This game follows the rules of the [original card game](https://fallout.fandom.com/wiki/Caravan_(game)) with a few constraints put in place to enable it to be well implemented for the command line. Details on gameplay and controls can be found in the [README](https://github.com/r3w0p/caravan/blob/main/README) as well as in this Wiki. Features that are planned for future project development can be found on the [Projects](https://github.com/r3w0p/caravan/projects) page.
 
 ## License
 
