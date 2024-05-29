@@ -6,7 +6,9 @@
 
 ```
 
-[![Build](https://github.com/r3w0p/caravan/actions/workflows/build.yml/badge.svg)](https://github.com/r3w0p/caravan/actions/workflows/build.yml)
+[![Windows](https://github.com/r3w0p/caravan/actions/workflows/windows.yml/badge.svg)](https://github.com/r3w0p/caravan/actions/workflows/windows.yml)
+[![Linux](https://github.com/r3w0p/caravan/actions/workflows/linux.yml/badge.svg)](https://github.com/r3w0p/caravan/actions/workflows/linux.yml)
+[![Testing](https://github.com/r3w0p/caravan/actions/workflows/testing.yml/badge.svg)](https://github.com/r3w0p/caravan/actions/workflows/testing.yml)
 
 A command-line version of the Caravan card game from Fallout: New Vegas.
 
